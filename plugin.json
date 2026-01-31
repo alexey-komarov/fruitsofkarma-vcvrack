@@ -16,7 +16,7 @@
       "slug": "Quadro360",
       "name": "Quadro360",
       "description": "Quadro mixer with 8 inputs/4 outputs with rotation control",
-      "tags": ["Mixer", "Quad", "Panning"]
+      "tags": ["Mixer", "Quad", "Panning", "Polyphonic"]
     }, {
       "slug": "PowVCO",
       "name": "PowVCO",
